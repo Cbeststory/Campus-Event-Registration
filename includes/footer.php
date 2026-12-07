@@ -1,0 +1,1 @@
+</main><footer class="site-footer"><div><strong>CampusEvents</strong><p>Making campus events easier to discover and manage.</p></div><span>© <?= date('Y') ?> Campus Event Registration System</span></footer><script src="<?= e(BASE_URL) ?>/assets/js/app.js"></script></body></html>
